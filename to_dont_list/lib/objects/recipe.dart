@@ -8,10 +8,10 @@ class Recipe {
   });
   final int cookTime;
   final String name;
-  final List<String> ingredients;
+  final String ingredients;
   final String category;
 
-  int ingredientCount() {
+  /*int ingredientCount() {
     return ingredients.length;
-  }
+  }*/
 }
