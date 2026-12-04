@@ -17,7 +17,7 @@ class _RecipeListState extends State<RecipeList> {
   final List<Recipe> recipes = [
     const Recipe(
         name: "Toast",
-        ingredients: ["bread", "butter"],
+        ingredients: "bread, butter",
         cookTime: 5,
         category: "Breakfast"),
   ];
@@ -40,13 +40,13 @@ class _RecipeListState extends State<RecipeList> {
     });
   }
 
-  void _handleNewRecipe(String name, String category, int cookTime) {
+  void _handleNewRecipe(String name, String category, String ingredients, int cookTime) {
     setState(() {
       recipes.insert(
           0,
           Recipe(
               name: name,
-              ingredients: const [],
+              ingredients: ingredients,
               cookTime: cookTime,
               category: category));
     });
